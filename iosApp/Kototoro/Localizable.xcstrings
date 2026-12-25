@@ -3241,13 +3241,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Searched: %lld · Failed: %lld · Remaining: %lld"
+            "value": "Searched %lld · Failed %lld · Remaining %lld"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "已查詢 %lld · 失敗 %lld · 剩餘 %lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已查询 %lld · 失败 %lld · 剩余 %lld"
           }
         }
       }
@@ -4625,13 +4631,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$@ · %2$lld installable"
+            "value": "%@ · %lld installable"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ · %lld 個可安裝"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %lld 个可安装"
           }
         }
       }
@@ -5277,10 +5289,16 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld works"
+            "value": "%lld titles"
           }
         },
         "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 部作品"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld 部作品"
@@ -5892,13 +5910,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "SIMKL currently only supports increasing watched episodes."
+            "value": "SIMKL currently only supports incrementing watched episodes."
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "SIMKL 當前僅支援增加已看集數。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SIMKL 当前仅支持增加已看集数。"
           }
         }
       }
@@ -5998,13 +6022,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not restored on iOS yet: %@"
+            "value": "Not yet restored on iOS: %@"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "iOS 暫不恢復：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS 暂不恢复：%@"
           }
         }
       }
@@ -7095,13 +7125,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld bookmarks"
+            "value": "Bookmarks %lld"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "書籤 %lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "书签 %lld"
           }
         }
       }
@@ -7271,13 +7307,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep %@ cloud backups"
+            "value": "Keep %@ copies in cloud"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "雲端保留 %@ 份"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "云端保留 %@ 份"
           }
         }
       }
@@ -7897,13 +7939,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn't read repository: %@"
+            "value": "Failed to load repo: %@"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "倉庫讀取失敗：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仓库读取失败：%@"
           }
         }
       }
@@ -9436,10 +9484,16 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "All dates, %@ total"
+            "value": "All time, %@ total"
           }
         },
         "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部日期，共 %@"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "全部日期，共 %@"
@@ -10622,13 +10676,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete “%1$@” and %2$lld works"
+            "value": "Delete \"%@\" and %lld titles"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "刪除“%@”及 %lld 部作品"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除“%@”及 %lld 部作品"
           }
         }
       }
@@ -15269,13 +15329,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uploaded %1$@ of %2$@"
+            "value": "Uploaded %@ / %@"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "已上傳 %@ / %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已上传 %@ / %@"
           }
         }
       }
@@ -15317,13 +15383,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Downloaded %1$@ of %2$@"
+            "value": "Downloaded %@ / %@"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "已下載 %@ / %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已下载 %@ / %@"
           }
         }
       }
@@ -15845,10 +15917,16 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld chapters done; %2$@"
+            "value": "Completed %lld chapters; %@"
           }
         },
         "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已完成 %lld 章；%@"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "已完成 %lld 章；%@"
@@ -15957,13 +16035,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imported “%1$@” with %2$lld episodes"
+            "value": "Imported \"%@\" (%lld episodes)"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "已匯入“%@”，共 %lld 集"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已导入“%@”，共 %lld 集"
           }
         }
       }
@@ -15973,13 +16057,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imported “%@”. Find it in Browse · Local works."
+            "value": "Imported \"%@\" — view it under Browse · Local files"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "已匯入“%@”，可在“瀏覽 · 本地作品”中檢視"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已导入“%@”，可在“浏览 · 本地作品”中查看"
           }
         }
       }
@@ -16117,10 +16207,16 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Played %lld seconds"
+            "value": "Played %llds"
           }
         },
         "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已播放 %lld 秒"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "已播放 %lld 秒"
@@ -16277,13 +16373,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Added %1$@ with %2$lld extensions"
+            "value": "Added %@ (%lld extensions)"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "已新增 %@，共 %lld 個擴充套件"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已添加 %@，共 %lld 个扩展"
           }
         }
       }
@@ -17222,13 +17324,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current: %@. Switch content space"
+            "value": "Current: %@, switch content space"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "當前：%@，切換內容空間"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前：%@，切换内容空间"
           }
         }
       }
@@ -17494,10 +17602,16 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld thoughts"
+            "value": "Thoughts %lld"
           }
         },
         "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "想法 %lld"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "想法 %lld"
@@ -19451,13 +19565,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld highlights"
+            "value": "Highlights %lld"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "摘錄 %lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "摘录 %lld"
           }
         }
       }
@@ -22610,13 +22730,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chapter progress: %lld%%"
+            "value": "Chapter progress %lld%%"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "本章進度 %lld%%"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本章进度 %lld%%"
           }
         }
       }
@@ -22674,13 +22800,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Episode progress: %lld%%"
+            "value": "Episode progress %lld%%"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "本集進度 %lld%%"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本集进度 %lld%%"
           }
         }
       }
@@ -24023,13 +24155,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updating (%1$lld/%2$lld): %3$@"
+            "value": "Updating (%lld/%lld): %@"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "正在批次更新 (%lld/%lld)：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在批量更新 (%lld/%lld)：%@"
           }
         }
       }
@@ -24599,13 +24737,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Migrating %1$@ (%2$lld/%3$lld done)"
+            "value": "Migrating %@ (%lld/%lld done)"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "正在遷移 %@（已完成 %lld/%lld）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在迁移 %@（已完成 %lld/%lld）"
           }
         }
       }
@@ -30237,13 +30381,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speech rate: %@×"
+            "value": "Speed %@×"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "語速 %@×"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "语速 %@×"
           }
         }
       }
@@ -30641,13 +30791,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "System (%@)"
+            "value": "Follow system (%@)"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "跟隨系統（%@）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "跟随系统（%@）"
           }
         }
       }
@@ -30785,13 +30941,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Migration failed: %@. The original record is kept; you can retry."
+            "value": "Migration failed: %@. Original record kept — you can retry."
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "遷移失敗：%@。原記錄保留，可重試。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "迁移失败：%@。原记录保留，可重试。"
           }
         }
       }
@@ -32131,13 +32293,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry interval: %@ seconds"
+            "value": "Retry delay %@s"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "重試間隔 %@ 秒"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重试间隔 %@ 秒"
           }
         }
       }
@@ -32659,13 +32827,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Required source not installed: %@"
+            "value": "Required sources not installed: %@"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "需要的來源未安裝：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要的来源未安装：%@"
           }
         }
       }
@@ -34737,13 +34911,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%2$lld works from %1$lld sources"
+            "value": "%lld titles from %lld sources"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "來自 %lld 個來源的 %lld 部作品"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "来自 %lld 个来源的 %lld 部作品"
           }
         }
       }
@@ -34753,10 +34933,16 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld works"
+            "value": "%lld titles"
           }
         },
         "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 部"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld 部"
@@ -34993,13 +35179,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Released %@"
+            "value": "Releases %@"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ 發售"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 发售"
           }
         }
       }
@@ -38721,13 +38913,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Progress is recorded for “%2$@” on “%1$@”"
+            "value": "Progress linked to \"%@\" in \"%@\""
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "進度記錄關聯到「%@」中的「%@」"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "进度记录关联到「%@」中的「%@」"
           }
         }
       }
@@ -39553,13 +39751,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "The interface returned error %lld: %@"
+            "value": "API error %lld: %@"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "介面返回錯誤 %lld：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接口返回错误 %lld：%@"
           }
         }
       }
@@ -40433,13 +40637,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean up records for %@"
+            "value": "Clear records for %@"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "清除 %@ 的記錄"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清理 %@ 的记录"
           }
         }
       }
@@ -42645,13 +42855,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Filters: %@"
+            "value": "Filter: %@"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "篩選：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "筛选：%@"
           }
         }
       }
@@ -42796,6 +43012,3398 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tap All to browse or post community reviews and articles"
+          }
+        }
+      }
+    },
+    "6 位配对码": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "6 位配对码"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "6-digit pairing code"
+          }
+        }
+      }
+    },
+    "IPv4 地址": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPv4 地址"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPv4 address"
+          }
+        }
+      }
+    },
+    "SIMKL 分类": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SIMKL 分类"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SIMKL categories"
+          }
+        }
+      }
+    },
+    "TMDB 内容": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TMDB 内容"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TMDB content"
+          }
+        }
+      }
+    },
+    "不可用": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不可用"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unavailable"
+          }
+        }
+      }
+    },
+    "两端请选择相同模式。同步新作品会互传标题，仅限可核实网站的来源。连接旧版时请关闭。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "两端请选择相同模式。同步新作品会互传标题，仅限可核实网站的来源。连接旧版时请关闭。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose the same mode on both devices. Syncing new titles shares titles only for verified web sources. Turn off when connecting to older versions."
+          }
+        }
+      }
+    },
+    "仍可返回并使用 6 位配对码。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仍可返回并使用 6 位配对码。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can still go back and use the 6-digit pairing code."
+          }
+        }
+      }
+    },
+    "会优先从 bangumi.wiki/api/v1/mirrors 拉取镜像列表（该探测接口通常需要外网环境才能连通；若无法访问会自动回退到云端镜像清单），并与官方节点一起实测连通性与延迟。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会优先从 bangumi.wiki/api/v1/mirrors 拉取镜像列表（该探测接口通常需要外网环境才能连通；若无法访问会自动回退到云端镜像清单），并与官方节点一起实测连通性与延迟。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tries fetching mirrors from bangumi.wiki/api/v1/mirrors first (falls back to the cloud mirror list if unreachable), then tests connectivity and latency alongside the official endpoint."
+          }
+        }
+      }
+    },
+    "你当前已登录 Bangumi 账号。第三方镜像由外部维护，存在数据或隐私泄露风险；虽然账号授权与进度同步仍走官方接口，但公开检索与浏览请求将经过该镜像。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你当前已登录 Bangumi 账号。第三方镜像由外部维护，存在数据或隐私泄露风险；虽然账号授权与进度同步仍走官方接口，但公开检索与浏览请求将经过该镜像。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You are signed in to Bangumi. Third-party mirrors are externally maintained and may pose privacy risks. Authorization and progress sync still use the official API, but public search and browse requests pass through the mirror."
+          }
+        }
+      }
+    },
+    "使用二维码内容配对": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用二维码内容配对"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pair using QR code text"
+          }
+        }
+      }
+    },
+    "使用地址配对": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用地址配对"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pair using address"
+          }
+        }
+      }
+    },
+    "使用第三方镜像风险提示": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用第三方镜像风险提示"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Third-party mirror risk notice"
+          }
+        }
+      }
+    },
+    "信任并配对": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "信任并配对"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trust & Pair"
+          }
+        }
+      }
+    },
+    "公开发布": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "公开发布"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Post publicly"
+          }
+        }
+      }
+    },
+    "关联": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关联"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link"
+          }
+        }
+      }
+    },
+    "关联作品（可选，不选则发为动态）": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关联作品（可选，不选则发为动态）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link a title (optional — leave empty to post as a status update)"
+          }
+        }
+      }
+    },
+    "关联作品（必选）": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关联作品（必选）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link a title (required)"
+          }
+        }
+      }
+    },
+    "关联后用它的资料展示": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关联后用它的资料展示"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use its metadata after linking"
+          }
+        }
+      }
+    },
+    "关联此作品": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关联此作品"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link this title"
+          }
+        }
+      }
+    },
+    "内容源原始资料": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内容源原始资料"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source metadata"
+          }
+        }
+      }
+    },
+    "再次同步前，需要重新配对。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再次同步前，需要重新配对。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You will need to pair again before syncing."
+          }
+        }
+      }
+    },
+    "写社区评论 / 读后感": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写社区评论 / 读后感"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write a review or comment"
+          }
+        }
+      }
+    },
+    "剧集目录": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "剧集目录"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Episode list"
+          }
+        }
+      }
+    },
+    "发布": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发布"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Post"
+          }
+        }
+      }
+    },
+    "发表": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发表"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publish"
+          }
+        }
+      }
+    },
+    "发表内容": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发表内容"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write post"
+          }
+        }
+      }
+    },
+    "发表动态": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发表动态"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Post update"
+          }
+        }
+      }
+    },
+    "发表评论 / 读后感": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发表评论 / 读后感"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Post review / comment"
+          }
+        }
+      }
+    },
+    "发送": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send"
+          }
+        }
+      }
+    },
+    "发送中…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送中…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sending…"
+          }
+        }
+      }
+    },
+    "发送回复": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送回复"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send reply"
+          }
+        }
+      }
+    },
+    "取消同步": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消同步"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel sync"
+          }
+        }
+      }
+    },
+    "只与选定的已配对设备同步阅读进度。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只与选定的已配对设备同步阅读进度。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync reading progress only with the selected paired device."
+          }
+        }
+      }
+    },
+    "同步地址": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步地址"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync address"
+          }
+        }
+      }
+    },
+    "同步失败。请确认两端同步模式相同、对方仍在等待、地址正确，并检查系统局域网权限。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步失败。请确认两端同步模式相同、对方仍在等待、地址正确，并检查系统局域网权限。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync failed. Make sure both devices use the same mode, the other device is waiting, the address is correct, and Local Network permission is enabled."
+          }
+        }
+      }
+    },
+    "同步已关闭": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步已关闭"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync disabled"
+          }
+        }
+      }
+    },
+    "同步本机没有的作品及进度": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步本机没有的作品及进度"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync titles and progress not yet on this device"
+          }
+        }
+      }
+    },
+    "回复": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回复"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reply"
+          }
+        }
+      }
+    },
+    "回复内容": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回复内容"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reply text"
+          }
+        }
+      }
+    },
+    "回复讨论": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回复讨论"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reply to discussion"
+          }
+        }
+      }
+    },
+    "回复评论": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回复评论"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reply to comment"
+          }
+        }
+      }
+    },
+    "在另一台设备上输入配对码，或扫描二维码": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在另一台设备上输入配对码，或扫描二维码"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the pairing code or scan the QR code on the other device"
+          }
+        }
+      }
+    },
+    "在另一台设备选择本机，再输入这个地址和端口。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在另一台设备选择本机，再输入这个地址和端口。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select this device on the other device, then enter this address and port."
+          }
+        }
+      }
+    },
+    "在同一局域网配对设备。此功能不需要 Google 账号。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在同一局域网配对设备。此功能不需要 Google 账号。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pair devices on the same local network. No Google account required."
+          }
+        }
+      }
+    },
+    "季集未知": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "季集未知"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unknown season/episode"
+          }
+        }
+      }
+    },
+    "对准另一台设备显示的 Kototoro 配对二维码。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "对准另一台设备显示的 Kototoro 配对二维码。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Point the camera at the pairing QR code on the other device."
+          }
+        }
+      }
+    },
+    "对方未完成本次配对，可以再试。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "对方未完成本次配对，可以再试。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The other device did not complete pairing. Please try again."
+          }
+        }
+      }
+    },
+    "尚未找到这份邀请。请确认对方仍显示二维码，或改用配对码。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未找到这份邀请。请确认对方仍显示二维码，或改用配对码。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invitation not found. Make sure the other device is still showing the QR code, or use the pairing code."
+          }
+        }
+      }
+    },
+    "局域网 IPv4 地址": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "局域网 IPv4 地址"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LAN IPv4 address"
+          }
+        }
+      }
+    },
+    "局域网同步不需要 Google Drive。如果你也使用 Drive 同步，从局域网收到的进度可能会在下次 Drive 同步时上传。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "局域网同步不需要 Google Drive。如果你也使用 Drive 同步，从局域网收到的进度可能会在下次 Drive 同步时上传。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LAN sync does not require Google Drive. If you also use Drive sync, progress received over LAN may upload on the next Drive sync."
+          }
+        }
+      }
+    },
+    "局域网接口": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "局域网接口"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LAN interface"
+          }
+        }
+      }
+    },
+    "局域网连接": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "局域网连接"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LAN connection"
+          }
+        }
+      }
+    },
+    "展开全文": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "展开全文"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read more"
+          }
+        }
+      }
+    },
+    "已关联": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关联"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linked"
+          }
+        }
+      }
+    },
+    "已登录 Bangumi 账号 · 请注意镜像数据风险": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已登录 Bangumi 账号 · 请注意镜像数据风险"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signed in to Bangumi · Mind mirror privacy risks"
+          }
+        }
+      }
+    },
+    "已锁定": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已锁定"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Locked"
+          }
+        }
+      }
+    },
+    "影视剧集": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影视剧集"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Movies & TV"
+          }
+        }
+      }
+    },
+    "忘记": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "忘记"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forget"
+          }
+        }
+      }
+    },
+    "忘记所选设备？": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "忘记所选设备？"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forget selected device?"
+          }
+        }
+      }
+    },
+    "忘记设备": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "忘记设备"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forget device"
+          }
+        }
+      }
+    },
+    "或输入二维码内容": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "或输入二维码内容"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Or paste QR code text"
+          }
+        }
+      }
+    },
+    "手动连接": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手动连接"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manual connection"
+          }
+        }
+      }
+    },
+    "手动连接信息": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手动连接信息"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manual connection info"
+          }
+        }
+      }
+    },
+    "打开系统设置": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开系统设置"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open System Settings"
+          }
+        }
+      }
+    },
+    "扫描配对二维码": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扫描配对二维码"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan pairing QR code"
+          }
+        }
+      }
+    },
+    "拒绝": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拒绝"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decline"
+          }
+        }
+      }
+    },
+    "搜索并选择关联作品…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索并选择关联作品…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search and link a title…"
+          }
+        }
+      }
+    },
+    "整理": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "整理"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Organize"
+          }
+        }
+      }
+    },
+    "文章 / 长评": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文章 / 长评"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Articles / Reviews"
+          }
+        }
+      }
+    },
+    "无法保存撤销，请重试。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法保存撤销，请重试。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not save revocation. Please try again."
+          }
+        }
+      }
+    },
+    "无法读取本机设备身份。请确认设备已解锁后再试。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取本机设备身份。请确认设备已解锁后再试。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not read device identity. Unlock the device and try again."
+          }
+        }
+      }
+    },
+    "无法读取设备身份，请确认设备已解锁。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取设备身份，请确认设备已解锁。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not read device identity. Make sure the device is unlocked."
+          }
+        }
+      }
+    },
+    "无痕中": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无痕中"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incognito"
+          }
+        }
+      }
+    },
+    "暂无已配对设备": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无已配对设备"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No paired devices"
+          }
+        }
+      }
+    },
+    "暂无已配对设备。请先在「局域网配对」中配对。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无已配对设备。请先在「局域网配对」中配对。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No paired devices yet. Pair a device in LAN Pairing first."
+          }
+        }
+      }
+    },
+    "暂无文章或长评": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无文章或长评"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No articles or reviews yet"
+          }
+        }
+      }
+    },
+    "暂无标题": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无标题"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untitled"
+          }
+        }
+      }
+    },
+    "暂无评论": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无评论"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No comments yet"
+          }
+        }
+      }
+    },
+    "暂无评论或讨论": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无评论或讨论"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No comments or discussions yet"
+          }
+        }
+      }
+    },
+    "暂未检测到可用的 Bangumi 接口，请检查网络或手动输入自定义地址。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂未检测到可用的 Bangumi 接口，请检查网络或手动输入自定义地址。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No working Bangumi endpoint detected. Check your network or enter a custom URL."
+          }
+        }
+      }
+    },
+    "未允许使用相机": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未允许使用相机"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera access denied"
+          }
+        }
+      }
+    },
+    "未包含": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未包含"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not included"
+          }
+        }
+      }
+    },
+    "未发布": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未发布"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unreleased"
+          }
+        }
+      }
+    },
+    "未完成配对。请检查验证码、设备网络和系统局域网权限。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未完成配对。请检查验证码、设备网络和系统局域网权限。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pairing incomplete. Check the code, network, and Local Network permission."
+          }
+        }
+      }
+    },
+    "未播": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未播"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not aired"
+          }
+        }
+      }
+    },
+    "未登录": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未登录"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not signed in"
+          }
+        }
+      }
+    },
+    "未能保存撤销，请重试。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未能保存撤销，请重试。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to save revocation. Please try again."
+          }
+        }
+      }
+    },
+    "未能获取镜像列表（bangumi.wiki 探测接口通常需外网访问），且官方接口暂不可用，请检查网络或手动输入自定义地址。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未能获取镜像列表（bangumi.wiki 探测接口通常需外网访问），且官方接口暂不可用，请检查网络或手动输入自定义地址。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not fetch mirror list and the official endpoint is unreachable. Check your network or enter a custom URL."
+          }
+        }
+      }
+    },
+    "本机编号": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本机编号"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This device ID"
+          }
+        }
+      }
+    },
+    "本次查找或邀请已结束，请重新开始。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "本次查找或邀请已结束，请重新开始。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This discovery or invitation has ended. Please start again."
+          }
+        }
+      }
+    },
+    "查看关联作品详情": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查看关联作品详情"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View linked title details"
+          }
+        }
+      }
+    },
+    "模型": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model"
+          }
+        }
+      }
+    },
+    "正在使用第三方镜像接口": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在使用第三方镜像接口"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Using third-party mirror"
+          }
+        }
+      }
+    },
+    "正在加载…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在加载…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading…"
+          }
+        }
+      }
+    },
+    "正在建立安全连接…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在建立安全连接…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Establishing secure connection…"
+          }
+        }
+      }
+    },
+    "正在查找附近的邀请…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在查找附近的邀请…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Searching for nearby invitations…"
+          }
+        }
+      }
+    },
+    "正在自动检索关联追踪站作品…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在自动检索关联追踪站作品…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Matching linked tracker entries…"
+          }
+        }
+      }
+    },
+    "正在读取社区内容…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在读取社区内容…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading community content…"
+          }
+        }
+      }
+    },
+    "正在连接已配对设备…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在连接已配对设备…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting to paired device…"
+          }
+        }
+      }
+    },
+    "添加关联": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加关联"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link title"
+          }
+        }
+      }
+    },
+    "添加关联 · 已登录的网站自动同步进度": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加关联 · 已登录的网站自动同步进度"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link title · Signed-in trackers sync automatically"
+          }
+        }
+      }
+    },
+    "用它的资料展示": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用它的资料展示"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use its metadata"
+          }
+        }
+      }
+    },
+    "登录后可发表评论与回复": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登录后可发表评论与回复"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in to post comments and replies"
+          }
+        }
+      }
+    },
+    "相机扫码不可用": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相机扫码不可用"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR scanner unavailable"
+          }
+        }
+      }
+    },
+    "短评 / 讨论": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "短评 / 讨论"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Short reviews / Discussions"
+          }
+        }
+      }
+    },
+    "确认设备": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "确认设备"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm device"
+          }
+        }
+      }
+    },
+    "社区内容": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "社区内容"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Community"
+          }
+        }
+      }
+    },
+    "稍后": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "稍后"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Later"
+          }
+        }
+      }
+    },
+    "章节目录": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "章节目录"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapter list"
+          }
+        }
+      }
+    },
+    "端口": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "端口"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Port"
+          }
+        }
+      }
+    },
+    "第三方镜像站由社区或个人维护，可能记录访问与检索数据，存在隐私与数据泄露风险。请勿向非官方站点输入账号密码或 Token；本应用的账号授权与进度同步始终直连 Bangumi 官方接口。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第三方镜像站由社区或个人维护，可能记录访问与检索数据，存在隐私与数据泄露风险。请勿向非官方站点输入账号密码或 Token；本应用的账号授权与进度同步始终直连 Bangumi 官方接口。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Third-party mirrors are maintained by the community and may log requests. Never enter passwords or tokens on unofficial sites; authorization and sync always connect directly to Bangumi's official API."
+          }
+        }
+      }
+    },
+    "结束配对": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "结束配对"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "End pairing"
+          }
+        }
+      }
+    },
+    "继续使用镜像": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "继续使用镜像"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue with mirror"
+          }
+        }
+      }
+    },
+    "缺少关联作品": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缺少关联作品"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No linked title"
+          }
+        }
+      }
+    },
+    "网络接口": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网络接口"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network interface"
+          }
+        }
+      }
+    },
+    "自动同步": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动同步"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-sync"
+          }
+        }
+      }
+    },
+    "自动获取并检测最快镜像": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动获取并检测最快镜像"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-detect fastest mirror"
+          }
+        }
+      }
+    },
+    "解除关联": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "解除关联"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlink"
+          }
+        }
+      }
+    },
+    "设备编号": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设备编号"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device ID"
+          }
+        }
+      }
+    },
+    "评分：不评分": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "评分：不评分"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rating: None"
+          }
+        }
+      }
+    },
+    "评论 / 讨论": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "评论 / 讨论"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reviews / Discussions"
+          }
+        }
+      }
+    },
+    "该追踪网站当前分区暂无可展示的公开社区内容。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "该追踪网站当前分区暂无可展示的公开社区内容。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No public community content is available in this section."
+          }
+        }
+      }
+    },
+    "请勾选要换源的作品": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请勾选要换源的作品"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select titles to migrate"
+          }
+        }
+      }
+    },
+    "请确认两端启用相同来源。无法核实的作品可先在本机打开，再同步。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请确认两端启用相同来源。无法核实的作品可先在本机打开，再同步。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make sure both devices enable the same sources. Open unverified titles locally first before syncing."
+          }
+        }
+      }
+    },
+    "请连接 Wi-Fi 或以太网，再尝试同步。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请连接 Wi-Fi 或以太网，再尝试同步。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect to Wi-Fi or Ethernet before syncing."
+          }
+        }
+      }
+    },
+    "请选择": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请选择"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select"
+          }
+        }
+      }
+    },
+    "返回使用配对码": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返回使用配对码"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to pairing code"
+          }
+        }
+      }
+    },
+    "这不是 Kototoro 配对二维码。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这不是 Kototoro 配对二维码。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is not a valid pairing QR code."
+          }
+        }
+      }
+    },
+    "连接方式": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接方式"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection method"
+          }
+        }
+      }
+    },
+    "连接账号并追踪进度": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接账号并追踪进度"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in to track progress"
+          }
+        }
+      }
+    },
+    "追踪关联": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "追踪关联"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tracker links"
+          }
+        }
+      }
+    },
+    "追踪状态与评分": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "追踪状态与评分"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status & rating"
+          }
+        }
+      }
+    },
+    "选择来源": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择来源"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select source"
+          }
+        }
+      }
+    },
+    "选择设备": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择设备"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select device"
+          }
+        }
+      }
+    },
+    "邀请编号": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "邀请编号"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invitation ID"
+          }
+        }
+      }
+    },
+    "重选": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重选"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reselect"
+          }
+        }
+      }
+    },
+    "镜像与连接设置": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜像与连接设置"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mirror & connection settings"
+          }
+        }
+      }
+    },
+    "镜像检测与测速": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜像检测与测速"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mirror test & speed check"
+          }
+        }
+      }
+    },
+    "长评 / 文章": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "长评 / 文章"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reviews / Articles"
+          }
+        }
+      }
+    },
+    "附近设备": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "附近设备"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nearby devices"
+          }
+        }
+      }
+    },
+    "，并使用其资料展示": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "，并使用其资料展示"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", and use its metadata"
+          }
+        }
+      }
+    },
+    "%lld 个可安装": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个可安装"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld installable"
+          }
+        }
+      }
+    },
+    "%@ 播出 / 上映": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 播出 / 上映"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Airs / releases %@"
+          }
+        }
+      }
+    },
+    "%@ 周排期": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 周排期"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ schedule"
+          }
+        }
+      }
+    },
+    "%@ 排期": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 排期"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ schedule"
+          }
+        }
+      }
+    },
+    "%@ 追踪": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 追踪"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ tracking"
+          }
+        }
+      }
+    },
+    "%@ 评论": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 评论"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ comments"
+          }
+        }
+      }
+    },
+    "%lld 条回复": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 条回复"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld replies"
+          }
+        }
+      }
+    },
+    "%lld 话": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 话"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld chapters"
+          }
+        }
+      }
+    },
+    "%lld 人评分": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 人评分"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ratings"
+          }
+        }
+      }
+    },
+    "全部 %lld 条": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部 %lld 条"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All %lld"
+          }
+        }
+      }
+    },
+    "已关联 %lld 个追踪网站": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关联 %lld 个追踪网站"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linked to %lld trackers"
+          }
+        }
+      }
+    },
+    "已看 %lld 集": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已看 %lld 集"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Watched %lld eps"
+          }
+        }
+      }
+    },
+    "已读 %lld 章": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已读 %lld 章"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read %lld chs"
+          }
+        }
+      }
+    },
+    "已导入 %lld 个书源": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已导入 %lld 个书源"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imported %lld book sources"
+          }
+        }
+      }
+    },
+    "已导入 %lld 个站点": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已导入 %lld 个站点"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imported %lld sites"
+          }
+        }
+      }
+    },
+    "已登录 · %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已登录 · %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signed in · %@"
+          }
+        }
+      }
+    },
+    "已切换到 %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已切换到 %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switched to %@"
+          }
+        }
+      }
+    },
+    "已配对：%@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已配对：%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paired: %@"
+          }
+        }
+      }
+    },
+    "待发送：%lld 条": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待发送：%lld 条"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pending: %lld"
+          }
+        }
+      }
+    },
+    "待读 %lld 章": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待读 %lld 章"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld unread chapters"
+          }
+        }
+      }
+    },
+    "新增 %lld 章节": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增 %lld 章节"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld new chapters"
+          }
+        }
+      }
+    },
+    "新刊加载失败：%@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新刊加载失败：%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to load releases: %@"
+          }
+        }
+      }
+    },
+    "回复 @%@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回复 @%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reply to @%@"
+          }
+        }
+      }
+    },
+    "在 %@ 打开": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 %@ 打开"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open on %@"
+          }
+        }
+      }
+    },
+    "在 %@ 中继续阅读": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 %@ 中继续阅读"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue reading in %@"
+          }
+        }
+      }
+    },
+    "用 %@ 继续阅读": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用 %@ 继续阅读"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue reading with %@"
+          }
+        }
+      }
+    },
+    "暂无 %@ 评论": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无 %@ 评论"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No %@ comments yet"
+          }
+        }
+      }
+    },
+    "社区 (%lld)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "社区 (%lld)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Community (%lld)"
+          }
+        }
+      }
+    },
+    "评分：%lld / 10": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "评分：%lld / 10"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rating: %lld / 10"
+          }
+        }
+      }
+    },
+    "查看全部 %lld 条评论": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查看全部 %lld 条评论"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View all %lld comments"
+          }
+        }
+      }
+    },
+    "第 %lld 卷": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %lld 卷"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volume %lld"
+          }
+        }
+      }
+    },
+    "第 %lld 段": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %lld 段"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paragraph %lld"
+          }
+        }
+      }
+    },
+    "第 %@ 集": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %@ 集"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Episode %@"
+          }
+        }
+      }
+    },
+    "推荐关联 · %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "推荐关联 · %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested match · %@"
+          }
+        }
+      }
+    },
+    "安装所选（%lld）": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装所选（%lld）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install selected (%lld)"
+          }
+        }
+      }
+    },
+    "迁移所选 %lld 部": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "迁移所选 %lld 部"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Migrate %lld selected"
+          }
+        }
+      }
+    },
+    "继续／重试 %lld 部": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "继续／重试 %lld 部"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue / retry %lld"
+          }
+        }
+      }
+    },
+    "使用本地进度 · 第 %lld 章": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用本地进度 · 第 %lld 章"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use local progress · Ch. %lld"
+          }
+        }
+      }
+    },
+    "使用本地进度 · 第 %lld 集": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用本地进度 · 第 %lld 集"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use local progress · Ep. %lld"
+          }
+        }
+      }
+    },
+    "已关联并同步到 %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关联并同步到 %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linked and synced to %@"
+          }
+        }
+      }
+    },
+    "已关联，但未能同步到 %@：%@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关联，但未能同步到 %@：%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linked, failed to sync to %@: %@"
+          }
+        }
+      }
+    },
+    "已关联 %@，连接账号后可自动同步进度": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关联 %@，连接账号后可自动同步进度"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linked to %@. Sign in to auto-sync progress"
+          }
+        }
+      }
+    },
+    "已关联 %@，但同步失败：%@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关联 %@，但同步失败：%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linked to %@, sync failed: %@"
+          }
+        }
+      }
+    },
+    "已关联 %@，阅读进度会自动同步": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关联 %@，阅读进度会自动同步"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linked to %@. Progress syncs automatically"
+          }
+        }
+      }
+    },
+    "邀请编号：%@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "邀请编号：%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invitation ID: %@"
+          }
+        }
+      }
+    },
+    "设备 %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设备 %@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device %@"
+          }
+        }
+      }
+    },
+    "以太网（%@）": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "以太网（%@）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ethernet (%@)"
+          }
+        }
+      }
+    },
+    "无法保存 Google 安全凭据（%lld）": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法保存 Google 安全凭据（%lld）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not save Google credentials (%lld)"
+          }
+        }
+      }
+    },
+    "无法移除 Google 安全凭据（%lld）": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法移除 Google 安全凭据（%lld）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not remove Google credentials (%lld)"
+          }
+        }
+      }
+    },
+    "无法读取 Google 安全凭据（%lld）": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取 Google 安全凭据（%lld）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not read Google credentials (%lld)"
+          }
+        }
+      }
+    },
+    "无法保存安全凭据（%lld）": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法保存安全凭据（%lld）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not save credentials (%lld)"
+          }
+        }
+      }
+    },
+    "无法移除安全凭据（%lld）": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法移除安全凭据（%lld）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not remove credentials (%lld)"
+          }
+        }
+      }
+    },
+    "无法访问安全存储（%lld）": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法访问安全存储（%lld）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not access secure storage (%lld)"
+          }
+        }
+      }
+    },
+    "剧集目录来自 %@，绑定播放源后即可播放对应集数。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "剧集目录来自 %@，绑定播放源后即可播放对应集数。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Episode list from %@. Link a playback source to watch."
+          }
+        }
+      }
+    },
+    "章节目录来自 %@，绑定阅读源后即可阅读对应章节。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "章节目录来自 %@，绑定阅读源后即可阅读对应章节。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapter list from %@. Link a reading source to read."
+          }
+        }
+      }
+    },
+    "将使用已登录的 %@ 账号发布。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将使用已登录的 %@ 账号发布。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Will post using your signed-in %@ account."
+          }
+        }
+      }
+    },
+    "将同步更新你已登录的 %@ 账号对该作品的收藏短评（每个作品仅保留一条）。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将同步更新你已登录的 %@ 账号对该作品的收藏短评（每个作品仅保留一条）。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Will also update your short comment on %@ (one per title)."
+          }
+        }
+      }
+    },
+    "已从 bangumi.wiki 获取镜像并检测到最快节点（%lld ms）。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已从 bangumi.wiki 获取镜像并检测到最快节点（%lld ms）。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fetched mirrors from bangumi.wiki; fastest node: %lld ms."
+          }
+        }
+      }
+    },
+    "bangumi.wiki 暂不可达（探测接口通常需外网访问），已从云端镜像清单获取并检测到最快节点（%lld ms）。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "bangumi.wiki 暂不可达（探测接口通常需外网访问），已从云端镜像清单获取并检测到最快节点（%lld ms）。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "bangumi.wiki unreachable; fastest cloud mirror: %lld ms."
+          }
+        }
+      }
+    },
+    "未能获取镜像列表（bangumi.wiki 探测接口通常需外网访问），已检测官方节点（%lld ms）。": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未能获取镜像列表（bangumi.wiki 探测接口通常需外网访问），已检测官方节点（%lld ms）。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not fetch mirror list; official endpoint: %lld ms."
+          }
+        }
+      }
+    },
+    "已选 %lld 项 · %lld 来源": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已选 %lld 项 · %lld 来源"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld selected · %lld sources"
+          }
+        }
+      }
+    },
+    "追踪 · %@ 等 %lld 个": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "追踪 · %@ 等 %lld 个"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tracking · %@ +%lld"
+          }
+        }
+      }
+    },
+    "追踪站已播至第 %lld 集（当前来源更新至第 %lld 集）": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "追踪站已播至第 %lld 集（当前来源更新至第 %lld 集）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tracker aired ep. %lld (source has %lld)"
+          }
+        }
+      }
+    },
+    "正在扩展搜索更多来源 (%lld/%lld)…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在扩展搜索更多来源 (%lld/%lld)…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Searching more sources (%lld/%lld)…"
+          }
+        }
+      }
+    },
+    "正在转换并安装 %@（%@ MB，请保持应用在前台）…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在转换并安装 %@（%@ MB，请保持应用在前台）…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Converting & installing %@ (%@ MB — keep app open)…"
+          }
+        }
+      }
+    },
+    "已检查 %lld 部，%lld 部有更新，%lld 部失败": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已检查 %lld 部，%lld 部有更新，%lld 部失败"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checked %lld titles · %lld updated · %lld failed"
+          }
+        }
+      }
+    },
+    "%lld 部收藏作品共有 %lld 个新章节": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 部收藏作品共有 %lld 个新章节"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld favorites have %lld new chapters"
+          }
+        }
+      }
+    },
+    "当前： %@，切换内容空间": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前： %@，切换内容空间"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current: %@, switch content space"
+          }
+        }
+      }
+    },
+    "，%lld 部已跳过": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "，%lld 部已跳过"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", %lld skipped"
+          }
+        }
+      }
+    },
+    "，跳过 %lld 个音频、文件或无网址的书源": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "，跳过 %lld 个音频、文件或无网址的书源"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", skipped %lld audio/file/no-URL book sources"
+          }
+        }
+      }
+    },
+    "，跳过 %lld 个需要爬虫运行时的站点": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "，跳过 %lld 个需要爬虫运行时的站点"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", skipped %lld sites requiring spider runtime"
           }
         }
       }

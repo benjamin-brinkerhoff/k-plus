@@ -8,8 +8,7 @@
           "stringSet": {
             "state": "translated",
             "values": [
-              "Continue reading in ${applicationName}",
-              "Continue reading with ${applicationName}"
+              "Continue reading in ${applicationName}"
             ]
           }
         },
