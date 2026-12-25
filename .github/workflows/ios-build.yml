@@ -52,7 +52,7 @@ jobs:
         id: jdk
         uses: actions/setup-java@v5
         with:
-          distribution: temurin
+          distribution: zulu
           java-version: '24'
           cache: gradle
 
