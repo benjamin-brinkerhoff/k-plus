@@ -12,7 +12,7 @@ final class AppUpdateTests: XCTestCase {
                    minOSVersion: minimum, localizedDescription: "Test release")
     }
 
-    private func feed(_ releases: [AppRelease], bundle: String = "org.skepsun.kototoro.ios") throws -> Data {
+    private func feed(_ releases: [AppRelease], bundle: String = "com.kplus.reader.ios") throws -> Data {
         let versions: [[String: Any]] = releases.map {
             ["version": $0.version, "buildVersion": $0.buildVersion, "downloadURL": $0.downloadURL.absoluteString,
              "size": $0.size, "sha256": $0.sha256, "minOSVersion": $0.minOSVersion,
@@ -36,7 +36,7 @@ final class AppUpdateTests: XCTestCase {
         for channel in AppUpdateChannel.allCases {
             let build = AppBuildInfo(info: ["CFBundleShortVersionString": "2.3.7", "CFBundleVersion": "7882",
                 "KototoroBuildConfiguration": "Release", "KototoroUpdateChannel": channel.rawValue,
-                "CFBundleIdentifier": "org.skepsun.kototoro.ios.resigned"])
+                "CFBundleIdentifier": "com.kplus.reader.ios.resigned"])
             XCTAssertEqual(build.description, "2.3.7 (7882)")
             XCTAssertEqual(build.channel, channel)
             XCTAssertFalse(build.isDebug)

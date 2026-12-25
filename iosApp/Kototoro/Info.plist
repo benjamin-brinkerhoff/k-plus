@@ -20,9 +20,9 @@
 	<key>BGTaskSchedulerPermittedIdentifiers</key>
 	<array>
 		<string>org.skepsun.kototoro.updates</string>
-		<string>org.skepsun.kototoro.ios.continued.*</string>
-		<string>org.skepsun.kototoro.ios.sync</string>
-		<string>org.skepsun.kototoro.ios.updates</string>
+		<string>com.kplus.reader.ios.continued.*</string>
+		<string>com.kplus.reader.ios.sync</string>
+		<string>com.kplus.reader.ios.updates</string>
 	</array>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>

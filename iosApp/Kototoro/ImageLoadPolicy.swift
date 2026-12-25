@@ -7,7 +7,7 @@ import os
 
 enum SourceIconRetry {
     /// Icon completions must not invalidate the browse page's AppStorage-backed filters and rebuild its catalog.
-    static let failures = UserDefaults(suiteName: "org.skepsun.kototoro.ios.source-icons")!
+    static let failures = UserDefaults(suiteName: "com.kplus.reader.ios.source-icons")!
 }
 
 /// Bounded request concurrency with priorities, the iOS counterpart of Android's `PriorityPermitPool`: a freed slot

@@ -1,0 +1,79 @@
+name: K+ iOS Build & Release
+
+# Builds the K+ iOS unsigned IPA (including the embedded OpenJDK Mobile Zero JVM)
+# using the repo's ios-build.yml workflow and publishes it as a versioned GitHub Release.
+on:
+  push:
+    branches: [ devel ]
+    paths:
+      - 'iosApp/**'
+      - '.github/workflows/ios-build.yml'
+      - '.github/workflows/k-plus-ios-release.yml'
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: Optional release version override (e.g. 2.7.5-kplus.1)
+        required: false
+        default: ''
+        type: string
+
+concurrency:
+  group: k-plus-ios-release-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-ipa:
+    uses: ./.github/workflows/ios-build.yml
+    with:
+      ref: ${{ github.sha }}
+      channel: release
+      version-name: ${{ inputs.version_name || '' }}
+    permissions:
+      contents: read
+
+  publish-release:
+    needs: build-ipa
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+
+      - name: Download built IPA artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ needs.build-ipa.outputs.artifact-name }}
+          path: dist
+
+      - name: Publish K+ versioned GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          ls -lh dist
+          IPA_FILE="$(find dist -maxdepth 2 -name '*.ipa' | head -n 1)"
+          if [ -z "$IPA_FILE" ]; then
+            echo "No IPA file found in downloaded artifact." >&2
+            exit 1
+          fi
+          BASE_NAME="$(basename "$IPA_FILE")"
+          OUT_NAME="KPlus-v0.1.${{ github.run_number }}-unsigned.ipa"
+          cp "$IPA_FILE" "dist/${OUT_NAME}"
+          TAG="kplus-v0.1.${{ github.run_number }}"
+          TITLE="K+ v0.1.${{ github.run_number }} (build ${{ github.run_number }})"
+          CHANGES="$(git log -n 8 --pretty=format:'- %s (%h)' HEAD)"
+          NOTES="Direct unsigned **K+** iOS IPA (fork of Kototoro with embedded OpenJDK Mobile Zero JVM) — **${TAG}**, commit \`${{ github.sha }}\`.
+
+          Original artifact: \`${BASE_NAME}\`
+
+          ### What's Updated
+          ${CHANGES}"
+          gh release create "$TAG" "dist/${OUT_NAME}" \
+            --repo "${{ github.repository }}" \
+            --target "${{ github.sha }}" \
+            --prerelease \
+            --title "$TITLE" \
+            --notes "$NOTES"

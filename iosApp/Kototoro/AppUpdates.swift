@@ -114,7 +114,7 @@ struct AppUpdateFeed: Decodable {
 
     func latest(osVersion: String) throws -> AppRelease {
         // Sideloading tools can change the installed bundle ID when signing; the feed keeps the original identity.
-        guard let app = apps.first(where: { $0.bundleIdentifier == "org.skepsun.kototoro.ios" }) else {
+        guard let app = apps.first(where: { $0.bundleIdentifier == "com.kplus.reader.ios" }) else {
             throw AppUpdateError.noRelease
         }
         let valid = app.versions.filter(\.isValid)

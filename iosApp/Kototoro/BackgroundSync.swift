@@ -67,10 +67,10 @@ final class BackgroundSync {
 
 /// The scheduler identifier `BGTaskSchedulerPermittedIdentifiers` lists under [suffix], such as `sync` or `continued.*`.
 /// The system only accepts identifiers the installed Info.plist lists, and a sideloading tool that re-signs the app
-/// under another bundle identifier rewrites the listed ones to match (`org.skepsun.kototoro.ios.<team>.sync`), so the
+/// under another bundle identifier rewrites the listed ones to match (`com.kplus.reader.ios.<team>.sync`), so the
 /// names are looked up instead of written out. An entry under the running bundle identifier wins.
 func permittedTaskIdentifier(_ suffix: String, excluding excluded: String? = nil) -> String {
-    let bundle = Bundle.main.bundleIdentifier ?? "org.skepsun.kototoro.ios"
+    let bundle = Bundle.main.bundleIdentifier ?? "com.kplus.reader.ios"
     let listed = Bundle.main.object(forInfoDictionaryKey: "BGTaskSchedulerPermittedIdentifiers") as? [String] ?? []
     let matches = listed.filter { $0.hasSuffix("." + suffix) && $0 != excluded }
     return matches.first { $0.hasPrefix(bundle + ".") } ?? matches.first ?? bundle + "." + suffix

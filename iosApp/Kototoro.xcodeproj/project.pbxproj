@@ -1054,7 +1054,7 @@
 				INFOPLIST_FILE = Kototoro/Info.plist;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Kototoro;
+				INFOPLIST_KEY_CFBundleDisplayName = "K+";
 				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -1085,7 +1085,7 @@
 					"$(KOTOTORO_LAN_LDFLAGS)",
 				);
 				CODE_SIGN_ENTITLEMENTS = Kototoro/Kototoro.entitlements;
-				PRODUCT_BUNDLE_IDENTIFIER = org.skepsun.kototoro.ios;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kplus.reader.ios;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) $(KOTOTORO_LAN_SWIFT_CONDITION)";
 				SWIFT_INCLUDE_PATHS = "$(inherited) $(KOTOTORO_LAN_HEADERS)";
@@ -1117,7 +1117,7 @@
 				INFOPLIST_FILE = Kototoro/Info.plist;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Kototoro;
+				INFOPLIST_KEY_CFBundleDisplayName = "K+";
 				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -1148,7 +1148,7 @@
 					"$(KOTOTORO_LAN_LDFLAGS)",
 				);
 				CODE_SIGN_ENTITLEMENTS = Kototoro/Kototoro.entitlements;
-				PRODUCT_BUNDLE_IDENTIFIER = org.skepsun.kototoro.ios;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kplus.reader.ios;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) $(KOTOTORO_LAN_SWIFT_CONDITION)";
 				SWIFT_INCLUDE_PATHS = "$(inherited) $(KOTOTORO_LAN_HEADERS)";
@@ -1162,7 +1162,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = org.skepsun.kototoro.ios.uitests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kplus.reader.ios.uitests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = Kototoro;
@@ -1174,7 +1174,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = org.skepsun.kototoro.ios.uitests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kplus.reader.ios.uitests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = Kototoro;
@@ -1190,9 +1190,9 @@
 				DEVELOPMENT_TEAM = 53L8K3RJ32;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = KototoroWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Kototoro;
+				INFOPLIST_KEY_CFBundleDisplayName = "K+";
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = org.skepsun.kototoro.ios.widget;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kplus.reader.ios.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -1209,9 +1209,9 @@
 				DEVELOPMENT_TEAM = 53L8K3RJ32;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = KototoroWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Kototoro;
+				INFOPLIST_KEY_CFBundleDisplayName = "K+";
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = org.skepsun.kototoro.ios.widget;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kplus.reader.ios.widget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;

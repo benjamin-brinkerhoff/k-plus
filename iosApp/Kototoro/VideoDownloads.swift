@@ -414,8 +414,8 @@ enum VideoDownloadError: LocalizedError {
 /// starting over, and one still running is joined instead of started again.
 final class VideoTransfers: NSObject, URLSessionDownloadDelegate, AVAssetDownloadDelegate, @unchecked Sendable {
     static let shared = VideoTransfers()
-    static let fileSessionID = "org.skepsun.kototoro.ios.video.files"
-    static let hlsSessionID = "org.skepsun.kototoro.ios.video.hls"
+    static let fileSessionID = "com.kplus.reader.ios.video.files"
+    static let hlsSessionID = "com.kplus.reader.ios.video.hls"
     private static let finishedSuffix = ".finished"
 
     private struct Listener {

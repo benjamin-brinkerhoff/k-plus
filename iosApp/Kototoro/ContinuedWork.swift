@@ -19,7 +19,7 @@ final class ContinuedWork {
     private static var running = 0
     private static var idleTimerWasDisabled = false
     /// Whether the system took each request: its progress shows nowhere else when it does not.
-    private static let log = Logger(subsystem: "org.skepsun.kototoro.ios", category: "ContinuedWork")
+    private static let log = Logger(subsystem: "com.kplus.reader.ios", category: "ContinuedWork")
 
     private let identifier: String
     private var title: String

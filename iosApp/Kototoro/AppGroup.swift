@@ -4,14 +4,14 @@ import Observation
 import os
 
 /// The App Group the app and its widget share. A sideloading store re-signs both under its own team and renames the
-/// group after it (`group.org.skepsun.kototoro.ios.<team>`, the team also ending the app's bundle identifier), so the
+/// group after it (`group.com.kplus.reader.ios.<team>`, the team also ending the app's bundle identifier), so the
 /// group actually granted is looked for instead of assumed: the groups the signing profile grants, the groups the
 /// store records in the Info.plist (`ALTAppGroups`), the original name with the bundle identifier's team, and last the
 /// original name.
 enum AppGroup {
-    static let original = "group.org.skepsun.kototoro.ios"
-    private static let originalBundle = "org.skepsun.kototoro.ios"
-    private static let log = Logger(subsystem: "org.skepsun.kototoro.ios", category: "AppGroup")
+    static let original = "group.com.kplus.reader.ios"
+    private static let originalBundle = "com.kplus.reader.ios"
+    private static let log = Logger(subsystem: "com.kplus.reader.ios", category: "AppGroup")
 
     /// Nil when no group is granted at all; the widget then has nothing to show.
     static let container: URL? = {
